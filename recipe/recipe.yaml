@@ -15,7 +15,7 @@ source:
   sha256: 217ffd515a6ff19514ef78bfedc5a67d883afd8dfe7e4006dc2ce7bcd3cb08d2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   script: ${{ R }} CMD INSTALL --build .
 
